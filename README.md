@@ -6,6 +6,7 @@ Freezing Depths is a small mod adding small changes and content to the Deep Free
 
 - **New Blocks:** A handful of new blocks; some decorative, some slightly dangerous.
 - **New Mobs:** A new friend, and a new foe.
+- **Worldgen Changes:** A couple of new features and, with the help of Biolith, completely redone generation for Ice Caves.
 
 ## Requirements
 
