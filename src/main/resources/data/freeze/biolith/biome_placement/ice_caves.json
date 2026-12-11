@@ -1,0 +1,255 @@
+{
+  "removals": [
+    {
+      "dimension": "minecraft:overworld",
+      "biome": "minecraft:ice_caves"
+    }
+  ],
+
+  "sub_biomes": [
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:frozen_peaks",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:value",
+        "parameter": "depth",
+        "min": 0.1
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:dripstone_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_peaks"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:lush_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_peaks"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:frozen_ocean",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:value",
+        "parameter": "depth",
+        "min": 0.1
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:dripstone_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_ocean"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:lush_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_ocean"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:deep_frozen_ocean",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:value",
+        "parameter": "depth",
+        "min": 0.1
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:dripstone_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:deep_frozen_ocean"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:lush_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:deep_frozen_ocean"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:ice_spikes",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:value",
+        "parameter": "depth",
+        "min": 0.1
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:dripstone_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:ice_spikes"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:lush_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:ice_spikes"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:frozen_river",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:value",
+        "parameter": "depth",
+        "min": 0.1
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:dripstone_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_river"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "dimension": "minecraft:overworld",
+      "target": "minecraft:lush_caves",
+      "biome": "minecraft:ice_caves",
+      "criterion": {
+        "type": "biolith:all_of",
+        "criteria": [
+          {
+            "type": "biolith:neighbor",
+            "biome": "minecraft:frozen_river"
+          },
+          {
+            "type": "biolith:value",
+            "parameter": "depth",
+            "min": 0.1
+          }
+        ]
+      }
+    }
+  ]
+}
